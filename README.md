@@ -8,4 +8,5 @@ nicolas
 meu primeiro projeto
 
 ate agora parendi pwd,lss,mdbird,notepad.tacar no git com push, colocar na mesa com add,fazer o commit
+aprendendo a ver oque mudou
 
